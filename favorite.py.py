@@ -1,0 +1,1 @@
+print("my favorite subject is introduction")
